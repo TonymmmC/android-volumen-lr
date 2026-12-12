@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icono: unos audífonos con una "L" y una "R" (108x108, zona segura 66x66 al centro) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Diadema -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:fillColor="#00000000"
+        android:pathData="M34,62 L34,54 A20,20 0 0,1 74,54 L74,62" />
+    <!-- Auricular izquierdo -->
+    <path android:fillColor="#FFFFFF" android:pathData="M29,58 h10 a3,3 0 0,1 3,3 v12 a3,3 0 0,1 -3,3 h-10 a3,3 0 0,1 -3,-3 v-12 a3,3 0 0,1 3,-3 z" />
+    <!-- Auricular derecho -->
+    <path android:fillColor="#FFFFFF" android:pathData="M69,58 h10 a3,3 0 0,1 3,3 v12 a3,3 0 0,1 -3,3 h-10 a3,3 0 0,1 -3,-3 v-12 a3,3 0 0,1 3,-3 z" />
+    <!-- Letra L -->
+    <path android:fillColor="#1E5AA8" android:pathData="M31,62 h2.5 v9 h4.5 v2.5 h-7 z" />
+    <!-- Letra R -->
+    <path android:fillColor="#1E5AA8" android:fillType="evenOdd" android:pathData="M71,62 h4 a3,3 0 0,1 0,6 h-0.5 l3.5,5.5 h-3 l-3.2,-5.5 h-0.3 v5.5 h-2.5 z M73.5,64.3 v1.5 h1.5 a0.75,0.75 0 0,0 0,-1.5 z" />
+</vector>
