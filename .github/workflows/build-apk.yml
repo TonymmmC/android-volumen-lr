@@ -1,10 +1,13 @@
-# Compila la app en los servidores de GitHub (gratis) y deja el APK para descargar.
-# Pestaña "Actions" del repositorio -> "Compilar APK" -> "Run workflow".
+# Compila la app en los servidores de GitHub (gratis) y publica el APK
+# como descarga directa en la sección "Releases" del repositorio.
 name: Compilar APK
 
 on:
   workflow_dispatch:
   push:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -23,3 +26,11 @@ jobs:
         with:
           name: VolumenLR-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+      - name: Publicar descarga directa
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk VolumenLR.apk
+          gh release view ultima >/dev/null 2>&1 || gh release create ultima --title "Volumen L/R (última versión)" --notes "APK para instalar en Android 8.0 o más nuevo."
+          gh release upload ultima VolumenLR.apk --clobber
